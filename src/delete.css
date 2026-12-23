@@ -1,0 +1,16 @@
+.hero-actions{flex-wrap:wrap;justify-content:flex-end}
+.delete-family-area{padding-top:0}
+.danger-panel{display:flex;align-items:center;justify-content:space-between;gap:24px;border-color:#eed5ce;background:#fff9f7}
+.danger-panel h2{margin:8px 0 6px}
+.danger-panel p{max-width:540px}
+.danger-panel .eyebrow{color:#b06456}
+.delete-dialog>p{color:#728173;font-size:13px;line-height:1.6}
+.delete-dialog .field-label{margin-top:24px}
+.delete-dialog .field-label strong{color:#a34d43}
+.delete-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:24px}
+.delete-error{color:#ac4a3e!important;font-size:12px;margin:10px 0 0}
+[data-theme=dark] .danger-panel{background:#2d2422;border-color:#65443e}
+[data-theme=dark] .danger-panel .eyebrow,[data-theme=dark] .delete-dialog .field-label strong{color:#e6a295}
+[data-theme=dark] .delete-dialog>p{color:#b5c4b4}
+[data-theme=dark] .delete-error{color:#ffc1b8!important}
+@media(max-width:700px){.danger-panel{align-items:flex-start;flex-direction:column}.danger-panel .button{width:100%}.delete-actions .button{flex:1}}

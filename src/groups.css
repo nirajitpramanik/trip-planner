@@ -1,0 +1,14 @@
+.new-group-button{white-space:nowrap}
+.trip-section+.trip-section{margin-top:42px}
+.status-badge,.status-select{display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:999px;padding:7px 11px;font-size:10px;font-weight:700;white-space:nowrap}
+.status-badge.status-planning,.status-select.status-planning{background:#f4ede1;color:#82684b;border-color:#eadcc6}
+.status-badge.status-planned,.status-select.status-planned{background:#e3eee1;color:#44694a;border-color:#cbdcc8}
+.status-badge.status-in_progress,.status-select.status-in_progress{background:#e3eee1;color:#44694a;border-color:#cbdcc8}
+.status-badge.status-complete,.status-select.status-complete{background:#e3eeeb;color:#3f7068;border-color:#c9dfd8}
+.status-select{min-height:42px;cursor:pointer;padding:8px 12px}
+.no-dates{margin-top:36px;max-width:830px}
+[data-theme=dark] .status-badge.status-planning,[data-theme=dark] .status-select.status-planning{background:#4a3c2c;color:#f4dab4;border-color:#735d42}
+[data-theme=dark] .status-badge.status-planned,[data-theme=dark] .status-select.status-planned{background:#2d4934;color:#d3ebcf;border-color:#4f7454}
+[data-theme=dark] .status-badge.status-in_progress,[data-theme=dark] .status-select.status-in_progress{background:#2d4934;color:#d3ebcf;border-color:#4f7454}
+[data-theme=dark] .status-badge.status-complete,[data-theme=dark] .status-select.status-complete{background:#294b48;color:#c6e9e3;border-color:#4a7570}
+@media(max-width:700px){.trip-section+.trip-section{margin-top:35px}.new-group-button{font-size:11px}.status-select{width:100%}}

@@ -1,0 +1,55 @@
+.theme-toggle{position:fixed;right:22px;bottom:22px;z-index:10;display:flex;align-items:center;gap:8px;border:1px solid #dce5d8;border-radius:999px;background:#fff;color:#355d42;padding:10px 14px;box-shadow:0 5px 20px #243a2926;font-size:11px;font-weight:700}
+.theme-toggle:hover{background:#eef5eb}
+.theme-toggle:focus-visible{outline:3px solid #83a986;outline-offset:2px}
+
+:root[data-theme=dark]{color-scheme:dark;color:#e5eee5;background:#141b18}
+[data-theme=dark] .sidebar{background:#18221c;border-color:#2b3c30}
+[data-theme=dark] .topbar,[data-theme=dark] .mobile-head{background:#19231d;border-color:#2a3a2e}
+[data-theme=dark] .mobile-menu,[data-theme=dark] .panel,[data-theme=dark] .trip-card,[data-theme=dark] .day-tab,[data-theme=dark] .item-card,[data-theme=dark] .modal,[data-theme=dark] .first-family form,[data-theme=dark] .setup-card{background:#202c24;border-color:#344536;color:#e5eee5}
+[data-theme=dark] .mobile-menu button,[data-theme=dark] .icon-button,[data-theme=dark] .side-link{color:#a8bba9}
+[data-theme=dark] .side-link:hover,[data-theme=dark] .side-link.active{background:#2b4231;color:#d6eace}
+[data-theme=dark] .sidebar-bottom,[data-theme=dark] .panel-heading,[data-theme=dark] .member,[data-theme=dark] .card-bottom,[data-theme=dark] .invite-list>div,[data-theme=dark] .detail-rows>div{border-color:#344536}
+[data-theme=dark] .brand-mark,[data-theme=dark] .avatar,[data-theme=dark] .count-pill,[data-theme=dark] .role-pill,[data-theme=dark] .new-trip-card>span,[data-theme=dark] .invite-icon{background:#34533c;color:#daf0d3}
+[data-theme=dark] .eyebrow,[data-theme=dark] .side-section,[data-theme=dark] .topbar-right,[data-theme=dark] .section-title span,[data-theme=dark] .item-main small{color:#9fbe9e}
+[data-theme=dark] .family-switch,[data-theme=dark] .family-switch select,[data-theme=dark] .field-label,[data-theme=dark] .member-name strong,[data-theme=dark] .item-main strong,[data-theme=dark] .day-tab strong,[data-theme=dark] .detail-rows strong{color:#e4efe0}
+[data-theme=dark] .page-heading p,[data-theme=dark] .page-sub,[data-theme=dark] .panel p,[data-theme=dark] .member-name span,[data-theme=dark] .member-name strong small,[data-theme=dark] .user-text small,[data-theme=dark] .card-date,[data-theme=dark] .card-bottom,[data-theme=dark] .item-main span,[data-theme=dark] .item-time,[data-theme=dark] .item-arrow,[data-theme=dark] .empty-day p,[data-theme=dark] .quiet-note,[data-theme=dark] .role-note,[data-theme=dark] .field-help,[data-theme=dark] .detail-rows>div,[data-theme=dark] .invite-list>div,[data-theme=dark] .setup-screen p{color:#afc0af}
+[data-theme=dark] .button.primary{background:#75a27b;color:#122419;box-shadow:none}
+[data-theme=dark] .button.primary:hover{background:#8bb691}
+[data-theme=dark] .button.secondary{background:#2b3b30;border-color:#46604a;color:#d9ebd4}
+[data-theme=dark] .button.secondary:hover{background:#39503e}
+[data-theme=dark] .button.danger,[data-theme=dark] .error-banner{background:#402c2a;border-color:#6b403a;color:#ffd2c9}
+[data-theme=dark] .text-button,[data-theme=dark] .today-button,[data-theme=dark] .card-arrow,[data-theme=dark] .create-another{color:#a9d5a6}
+[data-theme=dark] .new-trip-card,[data-theme=dark] .empty-card,[data-theme=dark] .empty-day{background:#1c2920;border-color:#3b5540;color:#b3d3af}
+[data-theme=dark] .new-trip-card:hover{background:#27392c}
+[data-theme=dark] .new-trip-card small,[data-theme=dark] .empty-day h3{color:#cee3ca}
+[data-theme=dark] .trip-hero{background:#294231}
+[data-theme=dark] .trip-hero:after{color:#34523b}
+[data-theme=dark] .hero-meta{color:#c4dac2}
+[data-theme=dark] .day-tab{color:#b0c0ae}
+[data-theme=dark] .day-tab.selected{background:#80aa82;border-color:#80aa82;color:#193122}
+[data-theme=dark] .day-tab.selected strong{color:#10291b}
+[data-theme=dark] .item-card:hover{background:#2c3d30;border-color:#6b9871}
+[data-theme=dark] .stay-card{background:#263b2d;border-color:#46664b}
+[data-theme=dark] .item-icon{background:#36513a;color:#d2ecd0}
+[data-theme=dark] .kind-flight,[data-theme=dark] .kind-train,[data-theme=dark] .kind-transport{background:#294650;color:#c8e9ed}
+[data-theme=dark] .kind-lodging{background:#424b32;color:#e0e7b7}
+[data-theme=dark] .kind-note{background:#50402e;color:#f4d2a4}
+[data-theme=dark] .role-select,[data-theme=dark] .input,[data-theme=dark] .invite-link input{background:#17221b;border-color:#435b47;color:#e5eee5}
+[data-theme=dark] .input::placeholder{color:#8da28d}
+[data-theme=dark] .input:focus{border-color:#94bf94;box-shadow:0 0 0 3px #94bf9433}
+[data-theme=dark] .invite-link,[data-theme=dark] .kind-grid button{border-color:#435b47}
+[data-theme=dark] .invite-link button,[data-theme=dark] .modal-close{background:#354d39;color:#d5ead0}
+[data-theme=dark] .kind-grid button{background:#1c2920;color:#c4d6c1}
+[data-theme=dark] .kind-grid button.chosen{background:#365940;border-color:#84b487;color:#eff9e9}
+[data-theme=dark] .auth-page{background:#141b18}
+[data-theme=dark] .auth-art{background:#3d6652}
+[data-theme=dark] .art-sun{background:#c4a777}
+[data-theme=dark] .art-hill{background:#264c3b}
+[data-theme=dark] .hill-two{background:#193d2c}
+[data-theme=dark] .auth-content h1 em{color:#a9d5a6}
+[data-theme=dark] .auth-content>p,[data-theme=dark] .auth-foot{color:#b2c3b1}
+[data-theme=dark] .setup-card code{background:#334737;color:#d8efd4}
+[data-theme=dark] .theme-toggle{background:#2b3e30;border-color:#537358;color:#e6f4e3;box-shadow:0 5px 20px #0006}
+[data-theme=dark] .theme-toggle:hover{background:#38543d}
+
+@media(max-width:700px){.theme-toggle{right:14px;bottom:14px;width:42px;height:42px;justify-content:center;padding:0}.theme-toggle span{display:none}}
